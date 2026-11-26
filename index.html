@@ -5,6 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guía Cultural de Granada</title>
     <link rel="stylesheet" href="css/estilos.css">
+        <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/398a170a-7758-43da-9f74-a93313bd23de/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "398a170a-7758-43da-9f74-a93313bd23de" })
+    )
+</script>
 </head>
 
 
@@ -120,15 +129,6 @@
             <p>&copy Inma M. Zafra - Programa Dinamización Cultural</p>
         </div>
     </footer>
-    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
-<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
-<script>
-  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/398a170a-7758-43da-9f74-a93313bd23de/config")
-    .then((res) => res.json())
-    .then(({ webchat }) =>
-      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "398a170a-7758-43da-9f74-a93313bd23de" })
-    )
-</script>
     <a href="#inicio"><img class="flecha" src="img/flecha.png"></a>
 </body>
 </html>
